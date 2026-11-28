@@ -172,7 +172,7 @@ blockquote {
   font-family: "Libertinus Serif", sans-serif;
   margin-inline: 0;
   padding-left: var(--h-padding);
-  border-left: 2px solid var(--bq-bg);
+  border-left: 1px solid var(--bq-bg);
 }
 .author {
   text-align: right;
