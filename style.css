@@ -51,6 +51,7 @@
   --margin: .65rem;
   --font-size: 20px;
   --bq-color: #7f7f7f;
+  --bq-bg: #ff00ff
 }
 
 /* @media (orientation: landscape) {
@@ -171,7 +172,7 @@ blockquote {
   font-family: "Libertinus Serif", sans-serif;
   margin-inline: 0;
   padding-left: var(--h-padding);
-  border-left: 3px solid var(--accent);
+  border-left: 2px solid var(--bq-bg);
 }
 .author {
   text-align: right;
