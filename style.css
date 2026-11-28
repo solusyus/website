@@ -94,7 +94,7 @@ body {
     margin: 0;
     font-family: "Libertinus Sans", sans-serif;
     font-size: var(--font-size);
-    line-height: 1;
+    line-height: 1.25;
     color: var(--color);
     background-color: var(--bg-color);
     min-height: 100vh;
