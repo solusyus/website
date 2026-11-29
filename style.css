@@ -173,7 +173,7 @@ blockquote {
   margin-inline: 0;
   padding-left: var(--h-padding);
   border-left: 1px solid var(--bq-bg);
-  -webkit-text-stroke: 1px black;
+  -webkit-text-stroke: .1px black;
 }
 .author {
   text-align: right;
