@@ -50,7 +50,7 @@
   --hby2-padding: .5rem;
   --margin: .65rem;
   --font-size: 20px;
-  --bq-color: #ffffff;
+  --bq-color: #0060ff;
   --bq-bg: #ff00ff
 }
 
@@ -173,7 +173,7 @@ blockquote {
   margin-inline: 0;
   padding-left: var(--h-padding);
   border-left: 1px solid var(--bq-bg);
-  -webkit-text-stroke: .1px black;
+ /* -webkit-text-stroke: .1px black; */
 }
 .author {
   text-align: right;
