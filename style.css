@@ -48,7 +48,7 @@
 }
 @font-face {
     font-family: "Crimson Text";
-    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+    src: url("fonts/CrimsonText-Regular.ttf") format("truetype");
 }
 @font-face {
     font-family: "Cormorant Garamond";
@@ -172,7 +172,7 @@ footer {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Playfair", serif;
+  font-family: "Crimson Text", serif;
   color: var(--color);
 }
 .site-heading :is(h1, h2, h3, h4, h5, h6) {
