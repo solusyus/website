@@ -40,11 +40,11 @@
 }
 @font-face {
     font-family: "Playfair";
-    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+    src: url("https://github.com/solusyus/website/blob/main/fonts/Playfair-VariableFont_opsz%2Cwdth%2Cwght.ttf") format("truetype");
 }
 @font-face {
     font-family: "Playfair Display";
-    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+    src: url("PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
 }
 @font-face {
     font-family: "Crimson Text";
@@ -52,7 +52,7 @@
 }
 @font-face {
     font-family: "Cormorant Garamond";
-    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+    src: url("CormorantGaramond-VariableFont_wght.ttf") format("truetype");
 }
 
 :root {
