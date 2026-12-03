@@ -78,6 +78,34 @@ The full license is linked/attached here: [`LICENSE-Jacquard-24`](./third-party-
 
 Source: [Jacquard 24](https://fonts.google.com/specimen/Jacquard+24) by Sarah Cadigan-Fried.
 
+## Playfair Display
+
+License: SIL Open Font License, Version 1.1 - 26 February 2007.<br>
+The full license is linked/attached here: [`LICENSE-Playfair Display`](./third-party-licenses/LICENSE-Playfair-Display).
+
+Source: [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) by Claus Eggers Sørensen.
+
+## Playfair
+
+License: SIL Open Font License, Version 1.1 - 26 February 2007.<br>
+The full license is linked/attached here: [`LICENSE-Playfair`](./third-party-licenses/LICENSE-Playfair).
+
+Source: [Playfair](https://fonts.google.com/specimen/Playfair) by Claus Eggers Sørensen.
+
+## Cormorant Garamond
+
+License: SIL Open Font License, Version 1.1 - 26 February 2007.<br>
+The full license is linked/attached here: [`LICENSE-Cormorant Garamond`](./third-party-licenses/LICENSE-Cormorant-Garamond).
+
+Source: [Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond) by Christian Thalmann
+
+## Crimson Text
+
+License: SIL Open Font License, Version 1.1 - 26 February 2007.<br>
+The full license is linked/attached here: [`LICENSE-Crimson Text`](./third-party-licenses/LICENSE-Crimson-Text).
+
+Source: [Playfair](https://fonts.google.com/specimen/Crimson+Text) by Sebastian Kosch
+
 ## MathJax
 
 License: Apache License, Version 2.0.<br>
