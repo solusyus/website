@@ -38,6 +38,22 @@
     font-family: "Jacquard24";
     src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
 }
+@font-face {
+    font-family: "Playfair";
+    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Playfair Display";
+    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Crimson Text";
+    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Cormorant Garamond";
+    src: url("fonts/Jacquard24-Regular.ttf") format("truetype");
+}
 
 :root {
   --accent: #0060ff;
